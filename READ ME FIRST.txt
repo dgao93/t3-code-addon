@@ -1,0 +1,66 @@
+T3 ADD-ON: SET UP THIS PC
+=========================
+
+This add-on for T3 Code shows several chats side by side. It also adds sidebar tabs, a usage bar and a permission
+menu. What it changes on this PC, and what it reads, is listed below. Read that first.
+
+It takes about 10 minutes.
+
+BEFORE YOU START
+- Install T3 Code, open it once, and sign in.
+- With the one line from the add-on's page you are already past step 1. The folder is then "T3 add-on setup" in your user folder.
+- If you have it as a zip file: right-click it, choose "Extract All", and keep the folder, for example in Documents.
+
+SET UP
+1. Open "Set up T3 add-on".
+   If Windows says it protected your PC, click "More info", then "Run anyway".
+2. If Python, Node or Git is missing, it is installed. Windows may ask for permission.
+3. Choose how to start. 1 is simple. 2 is the full set, with the dark theme and changed keys.
+4. When it asks, finish your replies and quit T3 with Ctrl+Q.
+5. T3 opens by itself. Wait until the window says "All set".
+
+GOOD TO KNOW
+- It is made for T3 in English on Windows.
+- Do not open the setup as administrator. T3 would then run as administrator too.
+- A chat group whose name is all capital letters, such as WORK, gets its own section at the top of the sidebar.
+
+LATER
+- To switch things on or off: in T3, click the small button beside the sidebar tabs, or "Add-on settings" at the foot of the sidebar.
+- For a newer version: press the Windows key, type "Update T3 add-on" and press Enter.
+- If something is broken, open "Set up T3 add-on" again. It is safe. It puts right what is
+  missing, and puts in the newest version.
+- Keep this folder. "Remove T3 add-on" in it takes the add-on out again.
+
+WHAT IT CHANGES ON THIS PC
+- T3's own program file: a few lines are changed. They load the add-on, let the split chats talk to T3, and, in
+  T3 Nightly, let the add-on open T3 again after an update. T3's original is kept, and goes back when you take the
+  add-on out. The originals of older T3 versions are kept too, about 20 MB each.
+  A small tool for this comes from npm, where programs for Node are kept. After a T3 update it can be fetched again.
+- T3 gets split chats, sidebar groups, a usage bar and a permission menu by the typing box.
+- New keys: Ctrl+N opens a chat beside the others, F1 to F9 jump between them, Ctrl+Tab goes back to the last one,
+  Ctrl+Alt+F forks a chat, Ctrl+Shift+Y closes one of several side by side, Ctrl+Shift+A opens the
+  permission menu. Each has a switch. Ctrl+Z also brings back a chat you just settled.
+- T3's own setting "Boring sidebar" is turned on. It groups chats by project, and the tabs need it.
+- Only with choice 2: T3 gets the dark theme "Claude Dark", which also changes how the typing box and the
+  sidebar look. Ctrl+Enter sends and stays in the chat. Ctrl+N starts a chat without a project.
+  Also on with choice 2: file links open in their Windows app, Ctrl+1 to Ctrl+9 pick a starred model, forks with
+  nothing going on are hidden, a note says when a chat is nearly full, and the window's X only minimizes T3.
+- Two small tasks run in the background. They put the add-on back after a T3 update. They never close T3.
+
+WHAT IT READS AND KEEPS
+- It reads T3's own records on this PC, its database and logs, to know your chats, what is running and how full a
+  chat is, and looks whether the last reply on the screen ends in a question. If you turn on the README and Clear buttons, it also reads the newest reply of a chat. It never writes there.
+- You do not need every AI. The usage bar shows only those that are set up in T3.
+- If Claude is on this PC, a line is added to Claude's own settings. After a reply, also outside T3, and at most every
+  2 minutes, Claude is asked in the background how much of your weekly limit is used. ChatGPT's Codex is asked the same, up to every
+  5 minutes while T3 is open. Turn the usage bar off, or one AI on it, and that asking stops.
+- Text you typed for a new chat that did not open is kept in a file on this PC until you pick it up.
+- The add-on keeps a record of what it did, on this PC only. It can name your projects,
+  chat groups and chats.
+- None of this is sent to whoever made the add-on. New versions are fetched from its page on
+  GitHub only when you ask for them.
+- It changes a chat only when you use a button, key or drag that does so.
+
+TAKE IT OUT
+- Open "Remove T3 add-on". T3 goes back to how it was shipped, and your own settings come back.
+- Python, Node and Git stay, and so do the add-on's own files, in the folder .startup-helpers in your user folder.

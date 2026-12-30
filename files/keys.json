@@ -1,0 +1,5 @@
+[
+ {"key": "mod+enter", "command": "composer.sendAndNextThread", "when": "false"},
+ {"key": "mod+enter", "command": "composer.sendBackground", "when": "false"},
+ {"key": "mod+n", "command": "chat.newWithoutProject", "when": "!terminalFocus"}
+]
